@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Custom Garment Quote</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+<h1>Custom Garment Quote</h1>
+
+
+<form 
+action="https://formspree.io/f/YOUR_FORM_ID"
+method="POST"
+enctype="multipart/form-data">
+
+
+<h3>1. Select Garment</h3>
+
+<select id="garment" name="Garment">
+
+<option value="shirts">Shirts</option>
+<option value="pullovers">Pullovers</option>
+<option value="hoodies">Hoodies</option>
+<option value="hats">Hats</option>
+<option value="totes">Totes</option>
+
+</select>
+
+
+
+<h3>2. Quantity</h3>
+
+<input 
+id="quantity"
+name="Quantity"
+type="number"
+value="1"
+min="1">
+
+
+
+<h3>3. Print Locations</h3>
+
+
+<label>
+<input type="checkbox" checked disabled>
+Front (Included)
+</label>
+
+
+<label>
+<input id="back" type="checkbox">
+Back
+(+$10 each under 5 / +$8 each 5+)
+</label>
+
+
+<label>
+<input id="tag" type="checkbox">
+Tag
+(+$5 each)
+</label>
+
+
+
+
+<h3>4. Upload Artwork</h3>
+
+<input 
+type="file"
+name="Artwork"
+accept=".png,.jpg,.jpeg,.pdf,.ai,.eps,.svg">
+
+
+
+<div class="quote">
+
+<h2>Your Quote</h2>
+
+<p>
+Price Per Garment:
+<span id="each">$43.00</span>
+</p>
+
+
+<p>
+Total:
+<span id="total">$43.00</span>
+</p>
+
+
+</div>
+
+
+<input 
+type="hidden"
+id="quote"
+name="Quote">
+
+
+
+<h3>5. Contact Information</h3>
+
+
+<input 
+name="Name"
+placeholder="Name"
+required>
+
+
+<input 
+name="Company"
+placeholder="Company">
+
+
+<input 
+name="Email"
+placeholder="Email"
+required>
+
+
+<input 
+name="Phone"
+placeholder="Phone">
+
+
+
+<textarea
+name="Notes"
+placeholder="Notes">
+</textarea>
+
+
+
+<button>
+Submit Quote
+</button>
+
+
+</form>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
